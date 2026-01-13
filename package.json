@@ -1,0 +1,12 @@
+{
+  "name": "poramet-resume",
+  "version": "1.0.0",
+  "description": "Portfolio website for Poramet Poncha",
+  "scripts": {
+    "build": "echo 'Build complete - static HTML site'",
+    "dev": "echo 'Dev server - open index.html directly'"
+  },
+  "keywords": ["portfolio", "resume", "developer"],
+  "author": "Poramet Poncha",
+  "private": true
+}
